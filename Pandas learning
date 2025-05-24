@@ -1,0 +1,17 @@
+# Pandas Learning 📊
+
+This folder contains my Pandas practice notebooks.  
+It covers:
+
+- Data Cleaning
+- Groupby and Aggregations
+- Merging and Joining
+- Pivoting Data
+
+## Files
+- `data_cleaning.ipynb`: Handling missing values and cleaning data
+- `groupby_aggregations.ipynb`: Using groupby and aggregating data
+- `merge_join_pivot.ipynb`: Merging, joining, and pivoting data
+
+## Dataset
+- `sales_data.csv`: Sample sales data used for practice
